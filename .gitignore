@@ -38,3 +38,13 @@ Thumbs.db
 
 # Office lock files
 .~lock.*
+# Secrets
+.env.*
+*.pem
+*.key
+
+# Claude Code: personal settings only (.claude/settings.json is shared)
+.claude/settings.local.json
+
+# Tests
+.pytest_cache/
